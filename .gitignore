@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables & secret keys
+.env
+
+# Large datasets, model weights, & compressed files
+*.zip
+*.tar.gz
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor & IDE settings
+.vscode/
+.idea/
