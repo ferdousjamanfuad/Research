@@ -1,0 +1,41 @@
+period,model,metric,threshold,point_estimate,lower_95,upper_95,bootstrap_standard_error,n_bootstrap,interval_method
+development_cross_fitted,Proposed calibrated stack,auc,,0.8082691919780522,0.7954666089188162,0.8206173079792053,0.006470284984092567,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Proposed calibrated stack,sensitivity,0.3,0.5935074100211715,0.5680382428284861,0.618844618978452,0.012983961429490236,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Proposed calibrated stack,specificity,0.3,0.853795538436848,0.8452589176987355,0.8626137275126283,0.004466092584047811,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Proposed calibrated stack,f1,0.3,0.5307668034080152,0.5096771075823079,0.5515563072136439,0.0107069084593391,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Proposed calibrated stack,brier,,0.11646383207805595,0.11193220913073071,0.12127719526792115,0.0023825788169315716,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Ghosh-informed XGBoost,auc,,0.8036416592113986,0.7905527731183403,0.8161599280774362,0.006569472999594024,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Ghosh-informed XGBoost,sensitivity,0.3,0.5850388143966125,0.559102873542712,0.6098808258435529,0.012940481133984886,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Ghosh-informed XGBoost,specificity,0.3,0.853795538436848,0.8449049461862201,0.8625944401976072,0.0045575516349361245,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Ghosh-informed XGBoost,f1,0.3,0.5251821349382325,0.5040324465260598,0.5450160671010876,0.010634674495217175,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Ghosh-informed XGBoost,brier,,0.11732579599269996,0.11267035005833786,0.12222547982350752,0.0024084030039306496,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Elshewey-informed Extra Trees,auc,,0.7718159039754673,0.7574977790172198,0.785536270577159,0.007132911280079617,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Elshewey-informed Extra Trees,sensitivity,0.3,0.4601270289343684,0.4347818118067066,0.48591090103837137,0.0131711721823855,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Elshewey-informed Extra Trees,specificity,0.3,0.8850906756539881,0.8770615955534651,0.8927946518963441,0.0040500507073035685,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Elshewey-informed Extra Trees,f1,0.3,0.4682226211849192,0.4457092194838778,0.4913672165715703,0.01168365433148227,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Elshewey-informed Extra Trees,brier,,0.12606215325354728,0.12109935771449203,0.13115890451761025,0.0026017687142357005,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Iftikhar-informed Random Forest,auc,,0.7959160420720628,0.7826166008016819,0.8084454261982225,0.006529711662330553,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Iftikhar-informed Random Forest,sensitivity,0.3,0.5222300635144672,0.49654611853410086,0.5485977116188956,0.013250854713692738,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Iftikhar-informed Random Forest,specificity,0.3,0.8656716417910447,0.8573033528319706,0.8737584504966357,0.004241503318586689,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Iftikhar-informed Random Forest,f1,0.3,0.49432197728790916,0.47262854816939276,0.5157824935759098,0.011009822552343845,5000,participant bootstrap percentile; fixed predictions
+development_cross_fitted,Iftikhar-informed Random Forest,brier,,0.12085717430351546,0.11590250083720502,0.12577900023871916,0.002477289754178889,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Proposed calibrated stack,auc,,0.8155175334170355,0.7994835333291718,0.8308319927399967,0.007930251452983244,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Proposed calibrated stack,sensitivity,0.3,0.5715767634854771,0.5398571583022714,0.6036917509982677,0.016128463315902987,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Proposed calibrated stack,specificity,0.3,0.8722324723247232,0.8623611331973989,0.8825165023871043,0.0051077603184044515,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Proposed calibrated stack,f1,0.3,0.5326244562590623,0.50592856140515,0.5583373722116366,0.013392910338908675,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Proposed calibrated stack,brier,,0.1127828266852309,0.1072803981506501,0.11837789040028303,0.002868457326158573,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Ghosh-informed XGBoost,auc,,0.8119428101698029,0.7961839622093919,0.827518801462056,0.007952470343401893,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Ghosh-informed XGBoost,sensitivity,0.3,0.5529045643153527,0.5213208274735743,0.5847012565532163,0.0161281340294938,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Ghosh-informed XGBoost,specificity,0.3,0.8738468634686347,0.8640016987144404,0.8838180967945842,0.005067290260163651,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Ghosh-informed XGBoost,f1,0.3,0.5215264187866928,0.4951896293727402,0.5482588025125339,0.013514451278874986,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Ghosh-informed XGBoost,brier,,0.11400163028254064,0.10840965596722302,0.11965270031510611,0.0028602100119056975,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Elshewey-informed Extra Trees,auc,,0.7820000172252759,0.7653522082834129,0.7983001705736795,0.008487756183674958,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Elshewey-informed Extra Trees,sensitivity,0.3,0.4429460580912863,0.41200681667252625,0.47502710291049055,0.016215146213647322,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Elshewey-informed Extra Trees,specificity,0.3,0.9035977859778598,0.8948587175443418,0.912135857720658,0.004475484315737538,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Elshewey-informed Extra Trees,f1,0.3,0.4720840243228303,0.44341251690526484,0.5,0.014581562910428517,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Elshewey-informed Extra Trees,brier,,0.12158360218290831,0.11558821920975722,0.12752400824381246,0.003025029237007526,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Iftikhar-informed Random Forest,auc,,0.8030301652860927,0.7870104971601881,0.8188922082686725,0.008161909499028593,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Iftikhar-informed Random Forest,sensitivity,0.3,0.5477178423236515,0.5150251298015871,0.580224644753602,0.016430513880122146,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Iftikhar-informed Random Forest,specificity,0.3,0.8703874538745388,0.8601426063518653,0.8802055350419652,0.005127788409587933,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Iftikhar-informed Random Forest,f1,0.3,0.5141187925998053,0.487293480172338,0.5412546672115617,0.013633867404785765,5000,participant bootstrap percentile; fixed predictions
+temporal_2021_2023,Iftikhar-informed Random Forest,brier,,0.1162465083451888,0.11067128876891584,0.12203064742131656,0.0028863714266842955,5000,participant bootstrap percentile; fixed predictions
